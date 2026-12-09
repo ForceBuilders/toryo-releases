@@ -1,23 +1,23 @@
 {
-  "version": "1.6.1",
-  "notes": "`PRODUCT_VERSION` 1.6.1 · `CONTRACT_VERSION` 4.11.2\n\n1.6.1 makes toryo's background services lighter on your machine when there's no work to do.\n\n### Changed\n\n- **toryo's background services check for work less often while they're idle**, so they use less CPU and battery when nothing is happening. New work still starts right away, because toryo wakes them as soon as you queue it.",
-  "pub_date": "2026-11-20T01:54:30.890Z",
+  "version": "1.7.0",
+  "notes": "`PRODUCT_VERSION` 1.7.0 · `CONTRACT_VERSION` 4.12.0\n\n1.7.0 adds knowledge pages that live in your repository and share through git, and memories that show whether they still hold.\n\n### Added\n\n- **toryo can consolidate a project's notes into knowledge pages committed to its repository**, so everyone who clones the project gets the same knowledge through git. Consolidation is opt-in, and you choose where each project's knowledge lives.\n- **Each memory now shows whether it's verified or unverified**, along with the sessions that back it up. A memory whose code has changed since it was checked is marked unverified, and memories that go unconfirmed fade over time instead of lingering.\n- **Rules load when a session needs them** instead of all at once, so the part every session carries stays small.\n- **`toryo update` refreshes your installed skills**, so they always match the release you're running.\n\n### Fixed\n\n- **Finishing an install always sets up your skills**, including when toryo's services were already running and healthy.\n- **A sequence run no longer looks stalled while a long setup step is working.**\n- **The built-in review criteria no longer flag code style.**\n- **A project's knowledge index stays within its size budget**, so it no longer crowds out the rest of a session.\n- **Knowledge file names keep whole words**, and the warning about sensitive paths only fires for files that are actually sensitive.",
+  "pub_date": "2026-12-09T01:59:22.752Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXgra3hTQmJGSWY3b1lBanNHc2s1RTZ2RDJNTEdMVzdEZjFFWjVaYlFGcGhpOTRMQ0xHaE9hYkV5bUo0b2djVi8xbjBRcGNJZkwzelQ4di9tQzFyVzZ3RT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS42LjEgVG9yeW8tYXJtNjQuYXBwLnRhci5negpGc2NuZDZiQmwxNWE0clNXZmNtaXVZUXYzVlEyYWU3TVBZbjBjWnU0TGd0MFl2Z2JiR2tRYmxGRDVwSVRkR0ZEdHhWeW1wNWhmN2IxQnJ5UE5GS0lBQT09Cg==",
-      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.6.1/Toryo-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXgxSlEyckRrZWNRdTZNaGM5VmRYZi9tSTFxNldrOFBZK29Qd3VLVUhvanpBdjI4cG5rek9GbkFDQW55akxqN0UybkhHN01hNWZtd25DTlcyN2hjZ1FnUT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS43LjAgVG9yeW8tYXJtNjQuYXBwLnRhci5negpVVmthV1pqMDc3ZFNyQjBoUHFlWGUyTHVmRjBBbW5KYmdJNXBBUkxjWnFmUUxYUmt0ME5YTm5jb3BwY1ZBL3doeng2ZUxrY3dqZjVESEw3RjhJM1pBZz09Cg==",
+      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.7.0/Toryo-arm64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXgzVy9jRUNYVzVlRG9iS2djUnlPbjFWT2VPU3EwenBRcnczZzYreTdzcDUzVnpiVTZFV01MR0xzK1pmeVd0SkhuTk54dE1INzVTNndUSHBMWWdoWWFRMD0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS42LjEgVG9yeW8teDY0LmFwcC50YXIuZ3oKNDhkcktsS29DV0cxeFEwS3lKNXdZVEF5bms2ekFKb2lJTjdSVzA1Y01vbGo5eUFBeGNNM2t2bHRzRk43MnpCUWJQM3JnMkdMN1JSM2h4SDhaUlJGQXc9PQo=",
-      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.6.1/Toryo-x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXgya2NaaGpRRld6UWl3VWh3U1NjaDE0dGZsU3N5VDVHYkk3WnpZbG1JU2RoaVJmdWorcGZTWUoxaWdJNkpwT2V6ei9tM3J4RWZEVmJ2bjNBZkNKSUVBWT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS43LjAgVG9yeW8teDY0LmFwcC50YXIuZ3oKdTNDZEVrUkF3eFRLTDhZZHQxWU1VcGxqVm1HMnVRV0E5c0lJUzZlY094M3prU0VkTXV0T2x4ajliQVdSRGJRTFhBMjBzOFloQTZLMktGU3doV1RlREE9PQo=",
+      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.7.0/Toryo-x64.app.tar.gz"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXg4L0dHNHNSU2czVTA2blVIQzlGZWJmT1ZIN3NiYmU1dWZCV2ZFYU5YNnlsdjlTWHhrVmo1eDQ2YTMrMEN5SGI0QzV6RGMxcHMyekZEVzZIUnRoMFVnbz0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS42LjEgdG9yeW8tMS42LjEtbGludXgteDY0LkFwcEltYWdlClVFU3VXMVloaVVJYWIvSnVFMmJBa29uWVhLREFxdXE1blhTcldWaE5qcnMxQS9QQjlsMkJLbGhuT2hkSmtWbHBEWmo5aXJLckVoTlFpaGE2VUQ2ckRnPT0K",
-      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.6.1/toryo-1.6.1-linux-x64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXg0UjhBcWRFOGRFWm9GMHJXamtHaC9la1RCd1QvR2tYamRVaTE5eDlIWUpsUll1RVBhZ3Q0NjRNZ2t3M3RSaFdxUTN5RHVPa2NKUFhjUkNpNW1jRGRRWT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS43LjAgdG9yeW8tMS43LjAtbGludXgteDY0LkFwcEltYWdlCklobXVKbWx3S2N6NnJORmJxcTl6aFQrRHB3RCthRXFzaUg5dGNoQU0xWGRZMnZCYmtSdmF4ajBzR2dKaGxWQkZ6MlhYMFlzd082VjV1UWREdWlXdUFBPT0K",
+      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.7.0/toryo-1.7.0-linux-x64.AppImage"
     },
     "linux-aarch64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXg5WWhZUG9iK2FmZVdPcU9QUjVhS1V5VGVOMmZrZlJvN3h1WUlkaFd5aHFkME9ic042cnZJaTdmWThVbUZLTnhKdENXMzFrUVc2UEtpT09GQ0hSZEFnWT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS42LjEgdG9yeW8tMS42LjEtbGludXgtYXJtNjQuQXBwSW1hZ2UKYzE3Nzkrb0FQNlpBeFlwdEhnVWE0UjZzWnVSdGp3U0tpYWMrSFFPeGVzWTJRTHJZdjZLUDdHdTN4aFhrTnlScVVPbXdKMlZKVitPZWhEc1dvWjBuQ2c9PQo=",
-      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.6.1/toryo-1.6.1-linux-arm64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXgveTNUVENBcTJmaHduS3QyWm9odnN2ZWE4cXdCbllOaGZOZHpSTDhsL3F6R3VIZU93M0JtaGxiMTNJTzJwNHBrWUUzYXdDWG5ZZS9wRUt1K3RqNmRnRT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS43LjAgdG9yeW8tMS43LjAtbGludXgtYXJtNjQuQXBwSW1hZ2UKbUN3OUFXdDY4Wm5ENFBoYnlaeUxrM0ozWlJSM01kcFYwMTBOVFdRYllHU0hzbzR5TnNGcnZRdHRnNlRDeTFmMGo1dDhJS1lEVEIvOXphNVhIUnVBREE9PQo=",
+      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.7.0/toryo-1.7.0-linux-arm64.AppImage"
     }
   }
 }
