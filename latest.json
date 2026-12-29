@@ -1,23 +1,23 @@
 {
-  "version": "1.8.1",
-  "notes": "`PRODUCT_VERSION` 1.8.1 · `CONTRACT_VERSION` 4.15.0\n\nLend one Mac to another: when the Mac you work on has no room for another job, toryo can now run it on a second Mac you own and bring the results back.\n\n### Added\n\n- **Run overflow on a second Mac.** Pair two Macs once, and waiting Claude Code jobs move to the other one when yours is full. Reviews, coding work and checks can all run there.\n- **Your work stays on your Mac.** Edits come back to your own checkout, and git and GitHub requests go through your Mac's login. The second Mac keeps nothing from a job once it ends.\n- **Nothing you change meanwhile is overwritten.** If you edit the same files while a job runs, or the second Mac drops off the network, the job runs again on your own Mac.\n- **Switch it on or off from either Mac.** The Dispatch screen shows your paired Macs, and each job shows where it ran.",
-  "pub_date": "2026-12-29T17:26:46.073Z",
+  "version": "1.8.2",
+  "notes": "`PRODUCT_VERSION` 1.8.2 · `CONTRACT_VERSION` 4.16.0\n\ntoryo now takes memory into account when deciding whether your Mac has room for another job, and it no longer restarts services that are only running slowly.\n\n### Changed\n\n- **A Mac that is short on memory now counts as full.** toryo stops adding jobs to it while memory is strained, and if you have paired a second Mac, waiting jobs can move there instead.\n- **Agents on a Mac can no longer search your entire home folder.** toryo refuses searches that start there, or in folders macOS protects such as Documents and Music.\n\n### Fixed\n\n- **A slow service is no longer restarted as if it had failed.** toryo gives it time to recover, so the jobs it is running are not cut off.\n- **Jobs with very long prompts now run on your second Mac.**\n- **Jobs on your second Mac no longer count against this Mac's slots** on the Dispatch screen.\n- **Help when your second Mac doesn't answer.** toryo now points you to the macOS Local Network permission, a common cause.",
+  "pub_date": "2026-12-29T21:53:15.657Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXh4Z28zbkg2dHloRDNrMGVzb3Bnb1ozYnFRRGRiSFdTOEx3aitIV0c3cXVZcXA2Zm56clJTSStDN2tLTWFZSUZhZW05QTYxcXp3NW1IUno0YmpUQk9nTT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjEgVG9yeW8tYXJtNjQuYXBwLnRhci5negp5enpwbzRDMXNBT1huSmZYL0RidXVIUCtpcDFDYnBrUlMyRmxOLzJzSGhxSmkyd3FqMDBhaVlxQ2tOVXBiYUUvaHBpT2J0TmE5MHZyeEhJbE1qTVJDQT09Cg==",
-      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.1/Toryo-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXg2TUJ3NmZVUXJwSXcrN1hGQ2VIS1dzWVNqdUNjUHdqQ2xLZmFELy8yN2U1WmV3SldOM3lsY3N6YnpqV2hDYlh3a3l5THpKUkdWS3U4NWQrcFZtcmVBaz0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjIgVG9yeW8tYXJtNjQuYXBwLnRhci5negpoV0tlVGltcDhvZW9OWTZCQk52Sll6aXJjNVhTMW5lNTUzRUROL29NUmpCc3FtaDRhcC9TL05WQzBCeFE5YVQxVmgzUmhYbU1YL05JWkpCL0RtOGZCQT09Cg==",
+      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.2/Toryo-arm64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXgvWlZadDlpUmFwSDQ0Z2tlNGRka0FDWmU3c0J4d0UwYllnbXRWR0R1YnFoTG9wMmJqd1E2YjRhMFVpVEY4OVpTMHcrL04zQmFqZHEwSG4wSkdBRkF3Zz0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjEgVG9yeW8teDY0LmFwcC50YXIuZ3oKampwMUJzR1g3NHZIOUhiOFFpSGpET2ZhK1JBV0RVQVR1RVlKMnd3Rk9QU0NVUmpwUXY2L0NFL0ZKSnlxdytUbUJZajh3SURGc2ZieFg1L1FDODB2REE9PQo=",
-      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.1/Toryo-x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXg4UDkwR3VENkV5bVpCeFhsdWF6QWhzblp6U3NpR0ovUGJtQVZpRjNkT1pzcFRDUVRmbkIxL2dSbU1rWWRETEN6UDFrb2M2NG1FcVlVeXhaanVTdjNRWT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjIgVG9yeW8teDY0LmFwcC50YXIuZ3oKYjdsdytDZEc3cHJKcGN1bGpwcEExYk1Ya3B4S1pXTUxrUGk0WHhVbVRreGlxczZvU0hLZllzTEt2MFR1V2tzcWdYR25ORU4zdTExbmN5a2pKZzNQQmc9PQo=",
+      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.2/Toryo-x64.app.tar.gz"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXh4VkhITm80eXFhRHIzM084OVJXbzg5U2lWekdYcStJOHQ3Vm4wRlBmT1VmUlNUVEtyZ0VXNU0ycnl4aDNvMnM1dWkxMjlDMVJ3N2hyTFpwL21DLy9RUT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjEgdG9yeW8tMS44LjEtbGludXgteDY0LkFwcEltYWdlCnc4dndOTEVadjhNSnBvL1ArSi9LTWdqTWtqQVMyV3I2cUxpazUrcVJ3dWg0TVd0MStEQ2R1QVBpUE1nVHl4STlDV2MrY0pZUkRkOVdHNXNMeEVKaEFRPT0K",
-      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.1/toryo-1.8.1-linux-x64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXgrUkphZjN1cXhpWmRMMCtKZHZkb2JwYXgybDJiSE1rSXc3Sko3RVlIMTYyc1htbkw0NXZoSFQrQUlHSkNXeW15MWdBVi9McTBldU5namxZYnhpdWFnYz0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjIgdG9yeW8tMS44LjItbGludXgteDY0LkFwcEltYWdlClAwTzl2Ym5VVm5lYXRkNnJxWFNWZ2xkaTYzMURsdXNYT2ZYTFFOMmVuTUozLytiMXRwQ256NHNvYWY0cUFWREw1MVM4dW1aQy9PZUJUcUZwTmNKVkFnPT0K",
+      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.2/toryo-1.8.2-linux-x64.AppImage"
     },
     "linux-aarch64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXg3V1NvNk9mZ2lTUlNiWlQ3TEMrVk1PUEgxazZRYjNFTFBPOEJLODl2eUdwWlVPZmRJUG91OVlsQnVSMFFwQzk0bkxqZ3lERUJSRWlSL0p3L0hRbHRBcz0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjEgdG9yeW8tMS44LjEtbGludXgtYXJtNjQuQXBwSW1hZ2UKRDNXUGkrQXJKSGFReUJXdmlQZEoxSlhrMFcwaWx2eGNPVUVSZFFZc0h0dGZocnhwUm9QY0h5RjM3ZGU1OGVZSUJhVkNUMWRCMjlQRlV2Ui8vQ0ppRHc9PQo=",
-      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.1/toryo-1.8.1-linux-arm64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXg5Z1FzclhhcWJ6Z3VwYmhmVTVQZjcwUXlhc2RwdVV0dGdRY0JYL2xURWJZUXVlaW10VlhyOVphMksxbEZMTVp6VjNxakZKZCtzekVHT0g2ZWpwT1RnUT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjIgdG9yeW8tMS44LjItbGludXgtYXJtNjQuQXBwSW1hZ2UKdUk1K3NPMWFaRHczTEk5T2tNTVdmcUNOTmNNSjVnZEtTUWdUM1JuZ3h3V1hRZ0hseXNwUm5PUjhudHNCOXpXVFpmNEVZOTB3SEt0a3ZHL0d6Qk4xQ1E9PQo=",
+      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.2/toryo-1.8.2-linux-arm64.AppImage"
     }
   }
 }
