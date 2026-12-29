@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "v1.8.0",
-  "publishedAt": "2026-12-29T04:06:36.616Z",
+  "version": "v1.8.1",
+  "publishedAt": "2026-12-29T17:26:46.073Z",
   "assets": [
     {
       "name": "SHA256SUMS",
@@ -14,104 +14,104 @@
       "sha256": null
     },
     {
-      "name": "toryo-1.8.0-darwin-arm64.tar.gz",
-      "size": 110502180,
-      "sha256": "398980faada0dea802759e2d6ba5f3f4d489598a3bf137ee012dd9da1118673e"
+      "name": "toryo-1.8.1-darwin-arm64.tar.gz",
+      "size": 110558584,
+      "sha256": "b7692272df86e91a1d1e0f3fbfcd1ddd5276f6440ab0eca76e6426c92d17a879"
     },
     {
-      "name": "toryo-1.8.0-darwin-x64.tar.gz",
-      "size": 103470518,
-      "sha256": "85d10b6c3894c6719e054c0d56097cc091f7b2aaaadad44eaa00ea148eb4b37d"
+      "name": "toryo-1.8.1-darwin-x64.tar.gz",
+      "size": 103526756,
+      "sha256": "e784f8e9350abe07f8b577af90ec7a0f710bd916532c333124a1ec7bcb9a3e95"
     },
     {
-      "name": "toryo-1.8.0-linux-arm64.AppImage",
-      "size": 204999176,
-      "sha256": "dbd62a30fea57bc2092cc49f2af7332e824acc915437ab946dd25c761aaff00b"
+      "name": "toryo-1.8.1-linux-arm64.AppImage",
+      "size": 205060616,
+      "sha256": "83af4fa82ea36264030a79c3ed04da9ba3d466490680141e12f08d09cbf22a54"
     },
     {
-      "name": "toryo-1.8.0-linux-arm64.AppImage.minisig",
+      "name": "toryo-1.8.1-linux-arm64.AppImage.minisig",
       "size": 305,
-      "sha256": "8c62aec2aa1f94db783002c77e0aa8f4067fc8a4e53736c01b0142d63f97fe4d"
+      "sha256": "19549f380b22c1c0ddd0ce82eb192c38f26e70771d2f50b7c41890c09e3432c6"
     },
     {
-      "name": "toryo-1.8.0-linux-arm64.deb",
-      "size": 115252970,
-      "sha256": "cafb460b28fc257216689e72ffbb430bae64c1073747fdb738330fbdefd5f7e5"
+      "name": "toryo-1.8.1-linux-arm64.deb",
+      "size": 115309460,
+      "sha256": "133be486f6ce480adb2da272f357f56b7948e15f0c107ae19c3ef2df8c1c2efc"
     },
     {
-      "name": "toryo-1.8.0-linux-arm64.rpm",
-      "size": 115253602,
-      "sha256": "6dad96094ac4d0c3cb8485b406b074a518b0a2fc85025d854feb18f981a110a9"
+      "name": "toryo-1.8.1-linux-arm64.rpm",
+      "size": 115310949,
+      "sha256": "4dd54417bf727807db33c8322d9e4fff130d7b01e51b3e45dcbc3a98fe809f3a"
     },
     {
-      "name": "toryo-1.8.0-linux-arm64.tar.gz",
-      "size": 106672133,
-      "sha256": "62a12528562df40ba4c5ae8b73fcc581c43a3014b34373a02fcb1c4069d98d30"
+      "name": "toryo-1.8.1-linux-arm64.tar.gz",
+      "size": 106732402,
+      "sha256": "d9553a3074998045b3a6d08d1ac4606404c4dff83594979b8e826b65e0f94088"
     },
     {
-      "name": "toryo-1.8.0-linux-x64.AppImage",
-      "size": 212752888,
-      "sha256": "92b65d58b59870802d134f1af2b9448f4b55a39600a62592dbfaa925fdf913b4"
+      "name": "toryo-1.8.1-linux-x64.AppImage",
+      "size": 212810232,
+      "sha256": "1097fa73d6d75d0bf0003db11e897fb6ee8c06f2a0011142dac37c683e401fbf"
     },
     {
-      "name": "toryo-1.8.0-linux-x64.AppImage.minisig",
+      "name": "toryo-1.8.1-linux-x64.AppImage.minisig",
       "size": 303,
-      "sha256": "db66c18730db8817017c38a231bbc75d4bf2a5ed19bcef1d2583eee693c9192e"
+      "sha256": "747d5c73dc9810c1bd16948b55560669534d10acb615ac350ba8c489901e0854"
     },
     {
-      "name": "toryo-1.8.0-linux-x64.deb",
-      "size": 118869852,
-      "sha256": "cb146221b4f60b7641c2b8053e374f5023e3dd2c2dcb2a41e926761f2299ed69"
+      "name": "toryo-1.8.1-linux-x64.deb",
+      "size": 118916004,
+      "sha256": "2ed937f54d53dcb61c2e89a1d9eb333d4e12361d4834507a5c30d1f0d0f89a46"
     },
     {
-      "name": "toryo-1.8.0-linux-x64.rpm",
-      "size": 118871844,
-      "sha256": "5f58e110eade355147430cba6886436a4d22488dfc08bdbf5227858f2045a696"
+      "name": "toryo-1.8.1-linux-x64.rpm",
+      "size": 118916028,
+      "sha256": "c7071f7ca08b97ded41d3fbf603aba362536066aeb7f30c03bccac0fbc0bb4fe"
     },
     {
-      "name": "toryo-1.8.0-linux-x64.tar.gz",
-      "size": 110260409,
-      "sha256": "7cb1ffa480201a8624b04ac4e6fc0d12ae0da7eaf61a5118eaa6f3ef7540dffa"
+      "name": "toryo-1.8.1-linux-x64.tar.gz",
+      "size": 110307833,
+      "sha256": "d9c820d46e3b4a4b1009a9044002449a54de9c447d202b45c57abce13e04eabf"
     },
     {
-      "name": "toryo-1.8.0-windows-x64-setup.exe",
-      "size": 86413456,
-      "sha256": "014509b70bc44cf8c0a40dc2017c514dc02509e5da218dba59e229ece20542f9"
+      "name": "toryo-1.8.1-windows-x64-setup.exe",
+      "size": 86442612,
+      "sha256": "338473263aa1e7ff4aabbfb2d12b8d7b0792aeeba07297eee9c5486f3a08548f"
     },
     {
-      "name": "toryo-1.8.0-windows-x64-setup.exe.minisig",
+      "name": "toryo-1.8.1-windows-x64-setup.exe.minisig",
       "size": 306,
-      "sha256": "4e97d67378d2eb500d544403c30809dc0a5592223880f4f808db2bff74aa2acc"
+      "sha256": "5dfd4ad22102884ecc69f3fc2ccfa8fc1c100275fc878c21bd21a8b737373b98"
     },
     {
       "name": "Toryo-arm64.app.tar.gz",
-      "size": 117997408,
-      "sha256": "60d1641f4f3b988856f59639475eba7e40c6955c2997536d1b6d2b452bec267c"
+      "size": 118059476,
+      "sha256": "296e925e7cb6e8c3c1bf20475a29eb2335f97bcf28e18470a4ee9a2d89de364d"
     },
     {
       "name": "Toryo-arm64.app.tar.gz.minisig",
       "size": 295,
-      "sha256": "b837abba9556997bb7bcb5822f07d5f2684d43d5240a8bd7b2244e857baa5b9d"
+      "sha256": "6349bbdf0b2cee8d922aa1cf101adb4be9731714f2af23ff5ea5a1de504197aa"
     },
     {
       "name": "Toryo-arm64.dmg",
-      "size": 118051984,
-      "sha256": "3390414132cdb8d07484302554bff1963858492bf8a2766df3c3e283b985e328"
+      "size": 118106938,
+      "sha256": "21f3ac41019763b608b9389d6e33c468fcc248ee23391366738ece6a221d2277"
     },
     {
       "name": "Toryo-x64.app.tar.gz",
-      "size": 111473459,
-      "sha256": "ecf2d7b744a56d6af2519772879a53d2fab416bb5045075a24109375209bc1e9"
+      "size": 111526646,
+      "sha256": "e225d397f9cd3f5fe9cf8ad5f43d9b98bff91ab0fb6355073b6e846b9e5abba6"
     },
     {
       "name": "Toryo-x64.app.tar.gz.minisig",
       "size": 293,
-      "sha256": "572e9efc6132dd30649468b4e02e18c5cbc624285c2d38e275df36d51822026c"
+      "sha256": "9f569ca92cb58c8054f7c2448e72e898e8b8bacd0cdad7a921734d6f1643c621"
     },
     {
       "name": "Toryo-x64.dmg",
-      "size": 111383024,
-      "sha256": "5b49ca28c1649e9c6c0113b7fb0b8f259d235261746fd71d25abaf020b97a795"
+      "size": 111417792,
+      "sha256": "2d81e22447cda6535a7605db6fa098801336b4ab3ebf2dafb7bb4638c4ae7772"
     }
   ]
 }
