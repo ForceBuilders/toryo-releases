@@ -1,23 +1,23 @@
 {
-  "version": "1.8.2",
-  "notes": "`PRODUCT_VERSION` 1.8.2 · `CONTRACT_VERSION` 4.16.0\n\ntoryo now takes memory into account when deciding whether your Mac has room for another job, and it no longer restarts services that are only running slowly.\n\n### Changed\n\n- **A Mac that is short on memory now counts as full.** toryo stops adding jobs to it while memory is strained, and if you have paired a second Mac, waiting jobs can move there instead.\n- **Agents on a Mac can no longer search your entire home folder.** toryo refuses searches that start there, or in folders macOS protects such as Documents and Music.\n\n### Fixed\n\n- **A slow service is no longer restarted as if it had failed.** toryo gives it time to recover, so the jobs it is running are not cut off.\n- **Jobs with very long prompts now run on your second Mac.**\n- **Jobs on your second Mac no longer count against this Mac's slots** on the Dispatch screen.\n- **Help when your second Mac doesn't answer.** toryo now points you to the macOS Local Network permission, a common cause.",
-  "pub_date": "2026-12-29T21:53:15.657Z",
+  "version": "1.8.3",
+  "notes": "`PRODUCT_VERSION` 1.8.3 · `CONTRACT_VERSION` 4.17.0\n\nJobs on your second Mac now use the same model as your own Mac, and the Mac you lend shows how many it is running.\n\n### Added\n\n- **See how busy the Mac you lend is.** The Dispatch screen on the Mac you lend now counts the jobs it is running for your other Mac. Open the count to see each one's state and run time.\n\n### Fixed\n\n- **Jobs on your second Mac now use the same model as your own Mac.** A job that did not name a model could run on Sonnet there when your own Mac would use Opus.",
+  "pub_date": "2026-12-30T00:30:48.564Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXg2TUJ3NmZVUXJwSXcrN1hGQ2VIS1dzWVNqdUNjUHdqQ2xLZmFELy8yN2U1WmV3SldOM3lsY3N6YnpqV2hDYlh3a3l5THpKUkdWS3U4NWQrcFZtcmVBaz0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjIgVG9yeW8tYXJtNjQuYXBwLnRhci5negpoV0tlVGltcDhvZW9OWTZCQk52Sll6aXJjNVhTMW5lNTUzRUROL29NUmpCc3FtaDRhcC9TL05WQzBCeFE5YVQxVmgzUmhYbU1YL05JWkpCL0RtOGZCQT09Cg==",
-      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.2/Toryo-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXgxWVBkTzZxMVhMVlV5MXMyZEszall3Tmc4K3k3OFdDaGVEMkxpVi9wVU4zTzBIZGF1a3dHMG9RY2s5L2JkYnRxL3VTcHZqeXVIdXIxWmFiR1JtSnV3ND0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjMgVG9yeW8tYXJtNjQuYXBwLnRhci5negorOHRoRmdjZksvL2ZQdzFnZWJDUFBvakphTHpTTElWM3lFSHFBdUJEWHhnbUVRVnozRmRGUVNuMm5jcGRqUmRiaDNFeHVuSUdzM3NtMWRuSjZnN3lCdz09Cg==",
+      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.3/Toryo-arm64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXg4UDkwR3VENkV5bVpCeFhsdWF6QWhzblp6U3NpR0ovUGJtQVZpRjNkT1pzcFRDUVRmbkIxL2dSbU1rWWRETEN6UDFrb2M2NG1FcVlVeXhaanVTdjNRWT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjIgVG9yeW8teDY0LmFwcC50YXIuZ3oKYjdsdytDZEc3cHJKcGN1bGpwcEExYk1Ya3B4S1pXTUxrUGk0WHhVbVRreGlxczZvU0hLZllzTEt2MFR1V2tzcWdYR25ORU4zdTExbmN5a2pKZzNQQmc9PQo=",
-      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.2/Toryo-x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXgrdlV3ZlVDU2RPTXRJTitEdlVsS2JYQU5JcFFlbEhka1pmODA0UFcwdmhZNFRkaktuaDVpQnBhNVdERlF1OEVmbDVVM1ZmNVB5Q3JFdU9lTnRqRlJ3QT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjMgVG9yeW8teDY0LmFwcC50YXIuZ3oKQ3NtbkZRR001MmhvUFFpRzYrck9xT1l0M2FjKzZ1a055MXpkYWpsdkVGaGZCaFQvdkVvS091MnFWOWpIcDZGOHNqSXBEYkxKcVVDa0x0eG9md0FsQnc9PQo=",
+      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.3/Toryo-x64.app.tar.gz"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXgrUkphZjN1cXhpWmRMMCtKZHZkb2JwYXgybDJiSE1rSXc3Sko3RVlIMTYyc1htbkw0NXZoSFQrQUlHSkNXeW15MWdBVi9McTBldU5namxZYnhpdWFnYz0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjIgdG9yeW8tMS44LjItbGludXgteDY0LkFwcEltYWdlClAwTzl2Ym5VVm5lYXRkNnJxWFNWZ2xkaTYzMURsdXNYT2ZYTFFOMmVuTUozLytiMXRwQ256NHNvYWY0cUFWREw1MVM4dW1aQy9PZUJUcUZwTmNKVkFnPT0K",
-      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.2/toryo-1.8.2-linux-x64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXh6Qmpxckc2QzVuVDEzTCtINVJSV2dhWTUzOEpXU0ZTZVNXVFdBcC9XSnBpVSthZlJzYnNHdElrWW83Vm9JbW9oQi95OUQzbis1c1p2dCtCUUl4Y0lRWT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjMgdG9yeW8tMS44LjMtbGludXgteDY0LkFwcEltYWdlCjlFMFQyRVI3ZlZ3WkdCMkhJdk5vcjBMNHQ4K2xjWHBEeVJmQjk4MVJGeS9YQVY3OXlmWUVvbjZVb3VGTnNxR3IyUWZHYTNrQmp6R2tyRmdEMXQvSkRBPT0K",
+      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.3/toryo-1.8.3-linux-x64.AppImage"
     },
     "linux-aarch64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXg5Z1FzclhhcWJ6Z3VwYmhmVTVQZjcwUXlhc2RwdVV0dGdRY0JYL2xURWJZUXVlaW10VlhyOVphMksxbEZMTVp6VjNxakZKZCtzekVHT0g2ZWpwT1RnUT0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjIgdG9yeW8tMS44LjItbGludXgtYXJtNjQuQXBwSW1hZ2UKdUk1K3NPMWFaRHczTEk5T2tNTVdmcUNOTmNNSjVnZEtTUWdUM1JuZ3h3V1hRZ0hseXNwUm5PUjhudHNCOXpXVFpmNEVZOTB3SEt0a3ZHL0d6Qk4xQ1E9PQo=",
-      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.2/toryo-1.8.2-linux-arm64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRvcnlvIHJlbGVhc2Uga2V5ClJVUmIzSHJRYlJ6dXgrSTFqbG9YOTMyZVZlc1YvQVBqcnF1WUpBd1ZhSW0vSDZ6Q0tHbFJrZ2wyT2NQK1ptS3NtQXpnLzB0S1lyc204V2NJMHNOSEtVYWxYM00ybjBKWnhnND0KdHJ1c3RlZCBjb21tZW50OiB0b3J5byB2MS44LjMgdG9yeW8tMS44LjMtbGludXgtYXJtNjQuQXBwSW1hZ2UKd3Uyd1hLd0lqYVZJU1MvYWxlYTRIazJIQVZZZXZkR2xDMHFVY09DVVY1UTA4UHE2amdOUXJwazU1Q0I1K1FGVm5DMS9PazBrWkhWbDV1RlFrL0t4Q1E9PQo=",
+      "url": "https://github.com/ForceBuilders/toryo-releases/releases/download/v1.8.3/toryo-1.8.3-linux-arm64.AppImage"
     }
   }
 }
